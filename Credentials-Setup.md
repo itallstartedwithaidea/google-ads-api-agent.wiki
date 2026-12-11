@@ -59,7 +59,7 @@ Free tier: 100 searches/month. Enables Google Search, Trends, and Ads Transparen
 |------------|----------------|
 | `GOOGLE_AI_API_KEY` | [Google AI Studio](https://aistudio.google.com) → Get API Key |
 
-Free tier: 15 RPM for Gemini 2.0 Flash. Used for AI image generation and vision analysis.
+Free tier request limits depend on the model. Used for AI image generation and vision analysis.
 
 ---
 

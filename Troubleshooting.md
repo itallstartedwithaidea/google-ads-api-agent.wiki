@@ -64,7 +64,7 @@ If your token is in "Test Account" mode:
 
 ### OpenAI API: "max_tokens not supported"
 
-GPT-5.2 models require `max_completion_tokens` instead of `max_tokens`.
+GPT-5 and newer models require `max_completion_tokens` instead of `max_tokens`.
 
 **Fix:** The Buddy deployment already handles this. If you're using the Python agent, update your API call parameters.
 
