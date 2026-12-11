@@ -41,7 +41,7 @@ Buddy is the production deployment of the Google Ads API Agent, running on Cloud
            ┌──────────┐  ┌────────┐  ┌────────┐  ┌──────────┐
            │ Claude   │  │ GPT    │  │ Gemini │  │ Google   │
            │ Opus/    │  │ 5.2/   │  │ 2.5/3  │  │ Ads API  │
-           │ Sonnet   │  │ 5.2Pro │  │ Flash  │  │ v22      │
+           │ Sonnet   │  │ 5.2Pro │  │ Flash  │  │ v26      │
            └──────────┘  └────────┘  └────────┘  └──────────┘
 ```
 

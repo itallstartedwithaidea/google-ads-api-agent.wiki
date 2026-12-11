@@ -51,7 +51,7 @@ uvicorn deploy.server:app --host 0.0.0.0 --port 8000
     "gemini": false
   },
   "tools_loaded": 28,
-  "model": "claude-opus-4-5-20251101"
+  "model": "claude-opus-5-5"
 }
 ```
 

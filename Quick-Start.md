@@ -2,13 +2,7 @@
 
 Get the agent running in under 5 minutes.
 
-## Option 1: Install as Package
-
-```bash
-pip install google-ads-agent
-```
-
-## Option 2: Clone from Source
+## Install
 
 ```bash
 git clone https://github.com/itallstartedwithaidea/google-ads-api-agent.git

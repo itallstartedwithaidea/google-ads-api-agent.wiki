@@ -95,10 +95,10 @@ WHERE campaign.status = 'ENABLED'
 ### `video_campaign_performance`
 ```sql
 SELECT campaign.name, campaign.id,
-       metrics.video_views, metrics.video_view_rate,
+       metrics.video_trueview_views, metrics.video_trueview_view_rate,
        metrics.video_quartile_p25_rate, metrics.video_quartile_p50_rate,
        metrics.video_quartile_p75_rate, metrics.video_quartile_p100_rate,
-       metrics.average_cpv, metrics.cost_micros, metrics.impressions
+       metrics.trueview_average_cpv, metrics.cost_micros, metrics.impressions
 FROM campaign
 WHERE campaign.advertising_channel_type = 'VIDEO'
   AND segments.date DURING {dateRange}
@@ -141,8 +141,8 @@ ORDER BY metrics.impressions DESC
 ### `video_ad_performance`
 ```sql
 SELECT ad_group_ad.ad.id, ad_group_ad.ad.name,
-       metrics.video_views, metrics.video_view_rate,
-       metrics.average_cpv, metrics.cost_micros,
+       metrics.video_trueview_views, metrics.video_trueview_view_rate,
+       metrics.trueview_average_cpv, metrics.cost_micros,
        metrics.impressions, metrics.clicks
 FROM ad_group_ad
 WHERE campaign.advertising_channel_type = 'VIDEO'
@@ -333,7 +333,7 @@ WHERE segments.date DURING {dateRange}
 ### `list_asset_groups`
 ```sql
 SELECT asset_group.name, asset_group.id, asset_group.status,
-       asset_group.performance_label, campaign.name,
+       asset_group.ad_strength, campaign.name,
        metrics.cost_micros, metrics.clicks, metrics.impressions,
        metrics.conversions
 FROM asset_group
@@ -344,14 +344,17 @@ WHERE segments.date DURING {dateRange}
 ```sql
 SELECT asset_group.name, asset_group_asset.asset,
        asset_group_asset.field_type,
-       asset_group_asset.performance_label
+       asset_group_asset.primary_status,
+       metrics.cost_micros, metrics.clicks, metrics.impressions,
+       metrics.conversions
 FROM asset_group_asset
+WHERE segments.date DURING {dateRange}
 ```
 
 ### `pmax_listing_groups`
 ```sql
 SELECT asset_group_listing_group_filter.type,
-       asset_group_listing_group_filter.vertical,
+       asset_group_listing_group_filter.listing_source,
        asset_group.name
 FROM asset_group_listing_group_filter
 ```
@@ -390,8 +393,7 @@ WHERE segments.date DURING {dateRange}
 SELECT conversion_action.id, conversion_action.name,
        conversion_action.type, conversion_action.category,
        conversion_action.status,
-       metrics.conversions, metrics.conversions_value,
-       metrics.all_conversions
+       metrics.all_conversions, metrics.all_conversions_value
 FROM conversion_action
 WHERE segments.date DURING {dateRange}
 ```

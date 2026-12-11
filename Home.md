@@ -25,9 +25,9 @@ An enterprise-grade, AI-powered Google Ads management system with **250+ API act
 - [[Sub-Agents]] — 6 specialist agents (Reporting, Research, Optimization, Shopping, Creative, Baymax)
 
 ### Deployment
-- [[Path A — Anthropic API]] — Programmatic deployment with Python
-- [[Path B — Agent Platform]] — Visual builder deployment
-- [[Path C — Cloudflare Production]] — Full-stack Buddy deployment
+- [[Path A — Anthropic API|Quick Start]] — Programmatic deployment with Python
+- [Path B — Agent Platform](https://github.com/itallstartedwithaidea/google-ads-api-agent#path-b-deploy-on-an-agent-platform-manual-ui) — Visual builder deployment
+- [[Path C — Cloudflare Production|Buddy Architecture]] — Full-stack Buddy deployment
 
 ### Reference
 - [[GAQL Query Reference]] — All 47 Google Ads Query Language queries
@@ -46,7 +46,7 @@ An enterprise-grade, AI-powered Google Ads management system with **250+ API act
 | Write Operations | 62 | Campaign CRUD, keyword management, bidding, budgets, extensions, labels, audiences, Merchant Center |
 | AI Tools | 12 | Web search, keyword research, URL scan, PageSpeed, creative builder, document storage, task management |
 | Sub-Agents | 6 | Reporting, Research, Optimization, Shopping/PMax, Creative, Creative Innovate |
-| Google Ads API | v22 | Full REST API coverage via `googleads.googleapis.com` |
+| Google Ads API | v26 | Full REST API coverage via `googleads.googleapis.com` |
 | Merchant Center | v2.1 | Product CRUD via Content API |
 
 ---

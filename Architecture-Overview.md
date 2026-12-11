@@ -5,7 +5,7 @@
 ```
 ┌─────────────────────────────────────────────────────────────────────┐
 │                    GOOGLE ADS AGENT (Main)                          │
-│                    claude-opus-4 · 21 Tools · 47 Reads · 62 Writes │
+│                    claude-opus-5-5 · 21 Tools · 47 Reads · 62 Writes │
 │                                                                     │
 │  ┌──────────────┐  ┌──────────────┐  ┌──────────────────────────┐  │
 │  │ Filter-First │  │    CEP       │  │  Session & State Manager │  │
@@ -105,8 +105,8 @@ Queries use progressively narrower filters to stay within API rate limits:
 
 ## Google Ads API Integration
 
-- **API Version**: v22
-- **Base URL**: `https://googleads.googleapis.com/v22`
+- **API Version**: v26
+- **Base URL**: `https://googleads.googleapis.com/v26`
 - **Auth**: OAuth2 refresh token → access token (cached in memory)
 - **Read**: `searchStream` endpoint with GAQL queries
 - **Write**: Resource-specific `:mutate` endpoints
