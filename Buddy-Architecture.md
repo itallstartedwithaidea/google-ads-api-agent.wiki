@@ -1,6 +1,6 @@
 # Buddy Architecture — Cloudflare Production System
 
-Buddy is the production deployment of the Google Ads API Agent, running on Cloudflare's edge infrastructure at [googleadsagent.ai](https://googleadsagent.ai).
+Buddy is the production deployment of the Google Ads API Agent, running on Cloudflare's edge infrastructure at [ahmeego.com](https://ahmeego.com).
 
 ## Stack Overview
 
@@ -113,7 +113,7 @@ The `buddy-agent` Worker runs as a Durable Object with the Cloudflare Agents SDK
 
 ## Tools Suite
 
-Buddy powers 6 web tools, all accessible at [googleadsagent.ai/tools](https://googleadsagent.ai/tools):
+Buddy powers 6 web tools, all accessible at [googleadsagent.ai/tools](https://ahmeego.com/tools):
 
 | Tool | Purpose |
 |------|---------|

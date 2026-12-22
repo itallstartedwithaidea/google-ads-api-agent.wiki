@@ -2,7 +2,7 @@
 
 An enterprise-grade, AI-powered Google Ads management system with **250+ API actions**, **6 specialized sub-agents**, and **live read/write access** to Google Ads accounts.
 
-**Live at:** [googleadsagent.ai](https://googleadsagent.ai)  
+**Live at:** [ahmeego.com](https://ahmeego.com)  
 **MCP Server:** [google-ads-mcp](https://github.com/itallstartedwithaidea/google-ads-mcp)
 
 ---
@@ -72,4 +72,14 @@ An enterprise-grade, AI-powered Google Ads management system with **250+ API act
 
 ---
 
-Built by [John Williams](https://itallstartedwithaidea.com) · [googleadsagent.ai](https://googleadsagent.ai)
+Built by [John Williams](https://itallstartedwithaidea.com) · [ahmeego.com](https://ahmeego.com)
+
+## Use Buddy without any setup
+
+**[Buddy by Ahmeego](https://ahmeego.com)** is our hosted Google Ads agent. No API keys needed.
+
+- **Inside Claude, Cursor or Gemini CLI:** add the connector `https://mcp.ahmeego.com/mcp` and sign in with Google ([setup guide](https://ahmeego.com/docs/mcp/))
+- **On the web:** [ahmeego.com](https://ahmeego.com)
+- **On your phone:** [iPhone and Android](https://ahmeego.com/apps/)
+
+Buddy reads Google Ads, Analytics and Search Console, and shows you every change before it is made.
