@@ -92,7 +92,7 @@ The `buddy-agent` Worker runs as a Durable Object with the Cloudflare Agents SDK
 
 | Provider | Models | Tool Calling |
 |----------|--------|-------------|
-| Anthropic | Claude Sonnet 4.6, Claude Opus 4.6 | Yes (ReAct) |
+| Anthropic | Claude Opus 5.6 (default), Claude Sonnet 5.6 | Yes (ReAct) |
 | OpenAI | GPT-5.2, GPT-5.2 Pro | Yes (ReAct) |
 | Google | Gemini 2.5 Flash, Gemini 2.5 Pro, Gemini 3 Flash Preview | Streaming only |
 

@@ -5,7 +5,7 @@
 ```
 ┌─────────────────────────────────────────────────────────────────────┐
 │                    GOOGLE ADS AGENT (Main)                          │
-│                    claude-opus-5-5 · 21 Tools · 47 Reads · 62 Writes │
+│                    claude-opus-5-6 · 21 Tools · 47 Reads · 62 Writes │
 │                                                                     │
 │  ┌──────────────┐  ┌──────────────┐  ┌──────────────────────────┐  │
 │  │ Filter-First │  │    CEP       │  │  Session & State Manager │  │

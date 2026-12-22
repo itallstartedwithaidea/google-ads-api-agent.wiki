@@ -51,7 +51,7 @@ uvicorn deploy.server:app --host 0.0.0.0 --port 8000
     "gemini": false
   },
   "tools_loaded": 28,
-  "model": "claude-opus-5-5"
+  "model": "claude-opus-5-6"
 }
 ```
 
@@ -72,7 +72,7 @@ The main AI endpoint for all tool-calling conversations.
   "sessionId": "user-session-id",
   "message": "Show me my top campaigns",
   "provider": "anthropic",
-  "model": "claude-sonnet-4-6",
+  "model": "claude-sonnet-5-6",
   "apiKey": "sk-ant-...",
   "gadsCreds": {
     "refreshToken": "1//...",
